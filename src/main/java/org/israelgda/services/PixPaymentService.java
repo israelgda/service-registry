@@ -8,8 +8,8 @@ import org.israelgda.commons.PaymentType;
 public class PixPaymentService implements PaymentService {
 
     @Override
-    public String paymentType() {
-        return PaymentType.PIX.name();
+    public PaymentType supports() {
+        return PaymentType.PIX;
     }
 
     @Override

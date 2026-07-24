@@ -8,8 +8,8 @@ import org.israelgda.commons.PaymentType;
 public class DebitCardPaymentService implements PaymentService {
 
     @Override
-    public String paymentType() {
-        return PaymentType.DEBIT_CARD.name();
+    public PaymentType supports() {
+        return PaymentType.DEBIT_CARD;
     }
 
     @Override
