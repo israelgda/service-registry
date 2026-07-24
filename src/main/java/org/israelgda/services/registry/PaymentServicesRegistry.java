@@ -1,5 +1,6 @@
 package org.israelgda.services.registry;
 
+import io.quarkus.arc.All;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 import org.israelgda.commons.PaymentMethod;
@@ -17,7 +18,7 @@ public class PaymentServicesRegistry {
     private final Map<PaymentMethod, PaymentService> paymentServices;
 
     @Inject
-    public PaymentServicesRegistry(List<PaymentService> paymentServices) {
+    public PaymentServicesRegistry(@All List<PaymentService> paymentServices) {
         this.paymentServices = paymentServices
                 .stream()
                 .collect(
