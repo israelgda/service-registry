@@ -3,6 +3,7 @@ package org.israelgda.usecases;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 import org.israelgda.commons.Payment;
+import org.israelgda.commons.PaymentDto;
 import org.israelgda.services.registry.PaymentServicesRegistry;
 
 @ApplicationScoped
