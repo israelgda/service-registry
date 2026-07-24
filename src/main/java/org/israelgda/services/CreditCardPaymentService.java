@@ -2,14 +2,14 @@ package org.israelgda.services;
 
 
 import jakarta.enterprise.context.ApplicationScoped;
-import org.israelgda.commons.PaymentType;
+import org.israelgda.commons.PaymentMethod;
 
 @ApplicationScoped
 public class CreditCardPaymentService implements PaymentService {
 
     @Override
-    public PaymentType supports() {
-        return PaymentType.CREDIT_CARD;
+    public PaymentMethod supports() {
+        return PaymentMethod.CREDIT_CARD;
     }
 
     @Override

@@ -1,9 +1,9 @@
 package org.israelgda.services;
 
-import org.israelgda.commons.PaymentType;
+import org.israelgda.commons.PaymentMethod;
 
 public interface PaymentService {
 
-    PaymentType supports();
+    PaymentMethod supports();
     String doPyament();
 }
