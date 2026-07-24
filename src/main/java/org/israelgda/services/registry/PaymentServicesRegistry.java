@@ -1,6 +1,7 @@
 package org.israelgda.services.registry;
 
 import jakarta.enterprise.context.ApplicationScoped;
+import jakarta.inject.Inject;
 import org.israelgda.commons.PaymentMethod;
 import org.israelgda.services.PaymentService;
 
@@ -13,8 +14,9 @@ import static java.util.stream.Collectors.toMap;
 @ApplicationScoped
 public class PaymentServicesRegistry {
 
-    private Map<PaymentMethod, PaymentService> paymentServices;
+    private final Map<PaymentMethod, PaymentService> paymentServices;
 
+    @Inject
     public PaymentServicesRegistry(List<PaymentService> paymentServices) {
         this.paymentServices = paymentServices
                 .stream()
