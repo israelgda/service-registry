@@ -29,7 +29,7 @@ public class PaymentServicesRegistry {
                 );
     }
 
-    public PaymentService getPaymentService(PaymentMethod paymentMethod) {
+    public PaymentService getPaymentServiceByMethod(PaymentMethod paymentMethod) {
         return paymentServices.get(paymentMethod);
     }
 }
